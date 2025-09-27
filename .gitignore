@@ -1,0 +1,18 @@
+# .gitignore for Networking Mini Project
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# VS Code settings folder
+.vscode/
+
+# Packet capture files (optional, can ignore if sensitive)
+demo.pcap
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
